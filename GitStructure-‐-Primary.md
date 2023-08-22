@@ -1,5 +1,6 @@
-### Welcome to the ZeroToHero wiki!
-## File Structure
+## Welcome to the ZeroToHero wiki!
+
+### File Structure
 
 Main > Notebook(s) > Application Notes
 
